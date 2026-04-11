@@ -26,20 +26,27 @@
 ## Color Palette
 
 ### Fill Colors
-- none: 20
+- none: 24
 - #ffffff: 10
-- #FFFFFF: 4
+- #FFFFFF: 5
+- #e7ebed: 3
 - #fadcdb: 2
-- #e7ebed: 2
+- #d2d6f9: 2
 - #fcf9ea: 2
+- #b0e38f: 1
+- #f5b9b7: 1
+- #616161: 1
+- #f1e4a2: 1
+- #caedb4: 1
 - #dbf5ff: 1
 - #dbf5f5: 1
-- #d2d6f9: 1
 
 ### Stroke Colors
-- #000000: 19
-- none: 18
-- #569230: 2
+- #000000: 27
+- none: 19
+- #569230: 3
+- #9e9e9e: 1
+- #95da69: 1
 - #314aa4: 1
 - #7f8b98: 1
 - #e74f4c: 1
@@ -47,15 +54,16 @@
 
 ## Font Sizes
 
-- 15px: 20
+- 15px: 28
 - 18px: 7
 - 17px: 3
 - 24px: 2
 - 28px: 1
+- 12px: 1
 
 ## Node Style Groups
 
-### SG-01 (11 nodes)
+### SG-01 (12 nodes)
 - Signature:
   - fillColor: none
   - gradientColor: none
@@ -67,7 +75,7 @@
   - align: center
   - verticalAlign: middle
   - overflow: width
-- Sample labels: 用例图模板（最小基线）, MJ_MID_XXX-模块标题, MJ_EX-第三方平台, 外部用户, 外部客户, 内部角色, 第三方
+- Sample labels: 用例图模板（最小基线）, MJ_MID_XXX-模块标题, MJ_EX-第三方平台, 外部用户, 次要用户, 外部客户, 内部角色, 第三方
 - Common sizes: 60x20, 10x10, 460x40, 520x30, 180x30
 
 ### SG-02 (10 nodes)
@@ -101,7 +109,23 @@
 - Sample labels: 样例区, 图例, 角色, 连线类型, 线桥示例, 域/分区颜色, 用例集合（3种）
 - Common sizes: 200x30, 140x24, 120x24, 160x24, 200x24
 
-### SG-04 (2 nodes)
+### SG-04 (3 nodes)
+- Signature:
+  - shape: stencil(rZNBDoIwEEVP06VNOyMga8R7EAFpRCAFFG4vOBioFcPC3fTz/p9mmDIM6iyqEgaibnR5TR4qbjKGRwagiizRqhkqhiHDIC11ctFlW8R0rqKRHKtbeR8TOvIhcsTRBaInRQJ3XsKJ+HOrySBtxyTt9lx6JHVAkutyd5J6sCm0KdzWfmmZJPCt9stLgk2hTa20N6flCGNUYKC5KtZRb3uq9yP1YP0tIf4S7Mt5rBuSzWBHrAe/Y76zQzFvZqrynBZ7+f1zkweJXgGGTw==)
+  - fillColor: #FFFFFF
+  - gradientColor: none
+  - strokeColor: #569230
+  - strokeWidth: 3
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: Actor标签
+- Common sizes: 26x33
+
+### SG-05 (2 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #fadcdb
@@ -116,7 +140,7 @@
 - Sample labels: MJ_MID
 - Common sizes: 520x260, 120x60
 
-### SG-05 (2 nodes)
+### SG-06 (2 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #e7ebed
@@ -131,12 +155,105 @@
 - Sample labels: MJ_EX
 - Common sizes: 180x220, 120x60
 
-### SG-06 (2 nodes)
+### SG-07 (1 nodes)
+- Signature:
+  - shape: stencil(jZFRDsIgEERPs58aYGM9QK33aCwVIkJDqdbbC1mbKiGmfzvDWyaZBaxH1Q4SBBuDdzf51F1QgCcQQlslvQ5xAmwA6955efVush3poU1kmu7ukX6YaY+lDcFepA4kz0ReJk8o/2U/cserfXUkbxbkcbZAogBhDuGW2BVfjEJwFssLsX9DjbYbW4nDWmavjaFbfL/n5UeLDofNGw==)
+  - fillColor: #e7ebed
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: 通用用例
+- Common sizes: 100x70
+
+### SG-08 (1 nodes)
+- Signature:
+  - shape: stencil(jZFRDsIgEERPs58aYGM9QK33aCwVIkJDqdbbC1mbKiGmfzvDWyaZBaxH1Q4SBBuDdzf51F1QgCcQQlslvQ5xAmwA6955efVush3poU1kmu7ukX6YaY+lDcFepA4kz0ReJk8o/2U/cserfXUkbxbkcbZAogBhDuGW2BVfjEJwFssLsX9DjbYbW4nDWmavjaFbfL/n5UeLDofNGw==)
+  - fillColor: #b0e38f
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: 主版用例
+- Common sizes: 100x70
+
+### SG-09 (1 nodes)
+- Signature:
+  - shape: stencil(jZFRDsIgEERPs58aYGM9QK33aCwVIkJDqdbbC1mbKiGmfzvDWyaZBaxH1Q4SBBuDdzf51F1QgCcQQlslvQ5xAmwA6955efVush3poU1kmu7ukX6YaY+lDcFepA4kz0ReJk8o/2U/cserfXUkbxbkcbZAogBhDuGW2BVfjEJwFssLsX9DjbYbW4nDWmavjaFbfL/n5UeLDofNGw==)
+  - fillColor: #f5b9b7
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: 国际化用例
+- Common sizes: 100x70
+
+### SG-10 (1 nodes)
+- Signature:
+  - shape: stencil(jZFRDsIgEERPs58aYGM9QK33aCwVIkJDqdbbC1mbKiGmfzvDWyaZBaxH1Q4SBBuDdzf51F1QgCcQQlslvQ5xAmwA6955efVush3poU1kmu7ukX6YaY+lDcFepA4kz0ReJk8o/2U/cserfXUkbxbkcbZAogBhDuGW2BVfjEJwFssLsX9DjbYbW4nDWmavjaFbfL/n5UeLDofNGw==)
+  - fillColor: #616161
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: 缺失用例
+- Common sizes: 100x70
+
+### SG-11 (1 nodes)
+- Signature:
+  - shape: stencil(jZFRDsIgEERPs58aYGM9QK33aCwVIkJDqdbbC1mbKiGmfzvDWyaZBaxH1Q4SBBuDdzf51F1QgCcQQlslvQ5xAmwA6955efVush3poU1kmu7ukX6YaY+lDcFepA4kz0ReJk8o/2U/cserfXUkbxbkcbZAogBhDuGW2BVfjEJwFssLsX9DjbYbW4nDWmavjaFbfL/n5UeLDofNGw==)
+  - fillColor: #f1e4a2
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: 会员用例
+- Common sizes: 100x70
+
+### SG-12 (1 nodes)
+- Signature:
+  - shape: stencil(nZBLDoAgDERP0z3SI/i5B4koRAWC+Lu9kMaIxpW7mfZNkw5gOSvhJHA2B28Huek2KMAKONdGSa9DVIA1YNlZL3tvF9OSdyKRSU12TRd2yrGU4OzIXUPgqE0GFuw3evlP+Df6AKO4P6Ry8t27jTiiJrE+AQ==)
+  - fillColor: none
+  - gradientColor: none
+  - strokeColor: #9e9e9e
+  - strokeWidth: 2
+  - dashed: 1
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+- Common sizes: 120x70
+
+### SG-13 (1 nodes)
 - Signature:
   - shape: stencil(rZNBDoIwEEVP06VNOyMga8R7EAFpRCAFFG4vOBioFcPC3fTz/p9mmDIM6iyqEgaibnR5TR4qbjKGRwagiizRqhkqhiHDIC11ctFlW8R0rqKRHKtbeR8TOvIhcsTRBaInRQJ3XsKJ+HOrySBtxyTt9lx6JHVAkutyd5J6sCm0KdzWfmmZJPCt9stLgk2hTa20N6flCGNUYKC5KtZRb3uq9yP1YP0tIf4S7Mt5rBuSzWBHrAe/Y76zQzFvZqrynBZ7+f1zkweJXgGGTw==)
-  - fillColor: #FFFFFF
+  - fillColor: #caedb4
   - gradientColor: none
-  - strokeColor: #569230
+  - strokeColor: #95da69
   - strokeWidth: 3
   - rounded: 0
   - whiteSpace: wrap
@@ -146,7 +263,55 @@
   - overflow: width
 - Common sizes: 26x33
 
-### SG-07 (1 nodes)
+### SG-14 (1 nodes)
+- Signature:
+  - shape: stencil(hVLREoIgEPwaXhk4wrFns/9wRkqmEiMt+/ukswQ1eru922NvjyMiu1VFowiwW2vNST102VZE7AiAritldTtEROREZAdj1dGari4RN4Vjuuhi7u6FHvuY6wD2RMQ53ch3Zo/ka1eUjsxDdgh7QCiokCMBfML41lnXnvA2oYkMxFlEmLO49FSHH05C9YmPOE2pjBlf6H8Tnwl8P7OhVifwlrXKjm9+IT+zv/ATiv/59SGY7gVPza/Nb2tI4V2K/AU=)
+  - fillColor: none
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - dashed: 1
+  - dashPattern: 1.00 4.00
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: 应用/系统用例
+- Common sizes: 119x34
+
+### SG-15 (1 nodes)
+- Signature:
+  - shape: stencil(hZJLEoIwDIZP06VMm8wIrhHvwUiRjpUyBRRvLzUq0KLu8vjS/EnKMG2rvJEMeNtZc5Y3VXQVwz0DUHUlrepGi2HGMC2NlSdr+rogv8kd6ayLuboXBqpLIkRXBPxOAf70DsRqVc/YnYi28Xf42Ft6WVBScIji5MWLeQEfYAX5xN4Qhm1xyazKDEbyaF/nJpQ5aYCQgeUoGHTFv5v8vfXRmM5VKq3p2vO8f94xRF8Dswc=)
+  - fillColor: #d2d6f9
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - overflow: width
+- Sample labels: MJ_系统标签
+- Common sizes: 124x31
+
+### SG-16 (1 nodes)
+- Signature:
+  - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
+  - fillColor: none
+  - gradientColor: none
+  - strokeColor: #000000
+  - strokeWidth: 2
+  - dashed: 1
+  - dashPattern: 1.00 4.00
+  - rounded: 0
+  - whiteSpace: wrap
+  - html: 1
+- Common sizes: 120x50
+
+### SG-17 (1 nodes)
 - Signature:
   - shape: stencil(rZNBDoIwEEVP06VNOyMga8R7EAFpRCAFFG4vOBioFcPC3fTz/p9mmDIM6iyqEgaibnR5TR4qbjKGRwagiizRqhkqhiHDIC11ctFlW8R0rqKRHKtbeR8TOvIhcsTRBaInRQJ3XsKJ+HOrySBtxyTt9lx6JHVAkutyd5J6sCm0KdzWfmmZJPCt9stLgk2hTa20N6flCGNUYKC5KtZRb3uq9yP1YP0tIf4S7Mt5rBuSzWBHrAe/Y76zQzFvZqrynBZ7+f1zkweJXgGGTw==)
   - fillColor: #FFFFFF
@@ -161,7 +326,7 @@
   - overflow: width
 - Common sizes: 26x33
 
-### SG-08 (1 nodes)
+### SG-18 (1 nodes)
 - Signature:
   - shape: stencil(rZNBDoIwEEVP06VNOyMga8R7EAFpRCAFFG4vOBioFcPC3fTz/p9mmDIM6iyqEgaibnR5TR4qbjKGRwagiizRqhkqhiHDIC11ctFlW8R0rqKRHKtbeR8TOvIhcsTRBaInRQJ3XsKJ+HOrySBtxyTt9lx6JHVAkutyd5J6sCm0KdzWfmmZJPCt9stLgk2hTa20N6flCGNUYKC5KtZRb3uq9yP1YP0tIf4S7Mt5rBuSzWBHrAe/Y76zQzFvZqrynBZ7+f1zkweJXgGGTw==)
   - fillColor: #FFFFFF
@@ -176,7 +341,7 @@
   - overflow: width
 - Common sizes: 26x33
 
-### SG-09 (1 nodes)
+### SG-19 (1 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #fcf9ea
@@ -191,7 +356,7 @@
 - Sample labels: MJ_INT
 - Common sizes: 120x60
 
-### SG-10 (1 nodes)
+### SG-20 (1 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #dbf5ff
@@ -206,7 +371,7 @@
 - Sample labels: MJ_BOSS
 - Common sizes: 120x60
 
-### SG-11 (1 nodes)
+### SG-21 (1 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #dbf5f5
@@ -221,7 +386,7 @@
 - Sample labels: MJ_BOSS_OA
 - Common sizes: 120x60
 
-### SG-12 (1 nodes)
+### SG-22 (1 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #d2d6f9
@@ -236,7 +401,7 @@
 - Sample labels: MJ_MKT
 - Common sizes: 120x60
 
-### SG-13 (1 nodes)
+### SG-23 (1 nodes)
 - Signature:
   - shape: stencil(lVLRDoIwDPyavS5bGwg8I/4HyaYsKsMBin8vcwgbEIxvvfa6u3YlmDVlUUsCrGmNvsinEm1J8EAAVFVKo9ohIpgTzE7ayLPRXSUcrgvLtNFNP+wLvetjtgPYy6GY8vSTODruvSuE5fKQHMIeHOQ0jkYC+ITxrauqPN00oRgF2mxHmLMf0lMdtgcJxWf6aAZpwv+RnxJfA/44C0/bDuZdbbL3F7+SX0y/micU3//zIZiPxd2ZX1se1pByR4n5Gw==)
   - fillColor: none
@@ -253,7 +418,7 @@
 - Sample labels: 标准集合
 - Common sizes: 180x70
 
-### SG-14 (1 nodes)
+### SG-24 (1 nodes)
 - Signature:
   - shape: stencil(nZBRDoQgDERP03+WHsHFe5iISyOCQdT19kIaIxq//Jtp3zTpAFaTaUYNUkwx+F6v1EYD+AUpyRkdKCYFqACrzgf9C352LfuxyWRWg1/yhT/nRE5IsZWuZtCSK8CPeI0e/hF+jV7AJM4PO7KWCyr390bSiNtEtQM=)
   - fillColor: #fcf9ea
@@ -268,7 +433,7 @@
 - Sample labels: 未上线集合
 - Common sizes: 180x70
 
-### SG-15 (1 nodes)
+### SG-25 (1 nodes)
 - Signature:
   - shape: stencil(nZBLDoAgDERP0z3SI/i5B4koRAWC+Lu9kMaIxpW7mfZNkw5gOSvhJHA2B28Huek2KMAKONdGSa9DVIA1YNlZL3tvF9OSdyKRSU12TRd2yrGU4OzIXUPgqE0GFuw3evlP+Df6AKO4P6Ry8t27jTiiJrE+AQ==)
   - fillColor: none
@@ -318,6 +483,78 @@
   - startArrow: block
   - endArrow: none
 
+### EG-04 (1 edges)
+- Signature:
+  - strokeColor: #e74f4c
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: orthogonalEdgeStyle
+  - startArrow: none
+  - endArrow: block
+
+### EG-05 (1 edges)
+- Signature:
+  - strokeColor: #ec7270
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: orthogonalEdgeStyle
+  - startArrow: none
+  - endArrow: block
+
+### EG-06 (1 edges)
+- Signature:
+  - strokeColor: #e74f4c
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+
+### EG-07 (1 edges)
+- Signature:
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+
+### EG-08 (1 edges)
+- Signature:
+  - strokeWidth: 2
+  - dashed: 1
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+
+### EG-09 (1 edges)
+- Signature:
+  - strokeWidth: 2
+  - dashed: 1
+  - dashPattern: 8.00 4.00 1.00 4.00
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+
 ## Edge Label Style Groups
 
 ### EL-01 (4 labels)
@@ -357,6 +594,82 @@
   - endArrow: none
 - Labels: 支持/依赖, 支持/依赖
 
+### EL-04 (1 labels)
+- Signature:
+  - strokeColor: #e74f4c
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: orthogonalEdgeStyle
+  - startArrow: none
+  - endArrow: block
+
+### EL-05 (1 labels)
+- Signature:
+  - strokeColor: #ec7270
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: orthogonalEdgeStyle
+  - startArrow: none
+  - endArrow: block
+
+### EL-06 (1 labels)
+- Signature:
+  - strokeColor: #e74f4c
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+- Labels: 红色强调
+
+### EL-07 (1 labels)
+- Signature:
+  - strokeWidth: 2
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+- Labels: 直连
+
+### EL-08 (1 labels)
+- Signature:
+  - strokeWidth: 2
+  - dashed: 1
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+- Labels: 直连虚线
+
+### EL-09 (1 labels)
+- Signature:
+  - strokeWidth: 2
+  - dashed: 1
+  - dashPattern: 8.00 4.00 1.00 4.00
+  - rounded: 0
+  - html: 1
+  - align: center
+  - verticalAlign: middle
+  - edgeStyle: none
+  - startArrow: none
+  - endArrow: block
+- Labels: 扩展路径
+
 ## Node Inventory
 
 | ID | Type | Label | X | Y | W | H |
@@ -371,8 +684,20 @@
 | u_b | user_object | 用例B | 300 | 170 | 100 | 70 |
 | u_c | user_object | 用例C | 460 | 170 | 100 | 70 |
 | u_ex | user_object | 外部用例 | 640 | 180 | 100 | 70 |
+| u_gray | user_object | 通用用例 | 140 | 270 | 100 | 70 |
+| u_green | user_object | 主版用例 | 300 | 270 | 100 | 70 |
+| u_pink | user_object | 国际化用例 | 460 | 270 | 100 | 70 |
+| u_dark | user_object | 缺失用例 | 140 | 350 | 100 | 70 |
+| u_yellow | user_object | 会员用例 | 300 | 350 | 100 | 70 |
 | a_user | user_object |  | 17 | 0 | 26 | 33 |
 | a_user_label | user_object | 外部用户 | 0 | 39 | 60 | 20 |
+| a_inline_label | user_object | Actor标签 | 700 | 180 | 26 | 33 |
+| set_midgray | user_object |  | 460 | 350 | 120 | 70 |
+| a_user_light | user_object |  | 17 | 0 | 26 | 33 |
+| a_user_light_label | user_object | 次要用户 | 0 | 39 | 60 | 20 |
+| sys_uc_label | user_object | 应用/系统用例 | 700 | 270 | 119 | 34 |
+| sys_mj_label | user_object | MJ_系统标签 | 700 | 320 | 124 | 31 |
+| c_transparent | user_object |  | 700 | 370 | 120 | 50 |
 | sec_legend | user_object | 图例 | 60 | 400 | 200 | 30 |
 | legend_role_title | user_object | 角色 | 60 | 440 | 120 | 24 |
 | a_role_ext | user_object |  | 17 | 0 | 26 | 33 |
@@ -413,6 +738,12 @@
 |  | u_a | u_b |
 |  | u_b | u_ex |
 |  | u_ex | u_c |
+|  | u_dark | set_midgray |
+|  | set_midgray | u_yellow |
+|  | u_pink | u_ex |
+|  | u_gray | u_green |
+|  | u_green | u_yellow |
+|  | u_dark | u_yellow |
 |  | l_a1 | l_a2 |
 |  | l_b1 | l_b2 |
 |  | l_c1 | l_c2 |
@@ -427,6 +758,12 @@
 | e_ext | 扩展 |
 | e_dep | 依赖 |
 | e_support | 支持/依赖 |
+| e_red_orth |  |
+| e_pink_orth |  |
+| e_red | 红色强调 |
+| e_direct | 直连 |
+| e_direct_dash | 直连虚线 |
+| e_direct_dash2 | 扩展路径 |
 | l_main | 主流程 |
 | l_ext | 扩展 |
 | l_support | 支持/依赖 |

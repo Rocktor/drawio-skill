@@ -11,6 +11,7 @@ from html import unescape
 from pathlib import Path
 
 FONT_SIZE_RE = re.compile(r"font-size:([0-9.]+)px")
+FONT_SIZE_NAN_RE = re.compile(r"font-size:NaNpx")
 TAG_STRIP_RE = re.compile(r"<[^>]+>")
 
 USECASE_SHAPE_PREFIX = "stencil(jZFR"

@@ -21,6 +21,7 @@ from drawio_utils import (
     EDGE_SIG_KEYS,
     EXPECTED_PAGE_SETTINGS,
     FONT_SIZE_RE,
+    FONT_SIZE_NAN_RE,
     NODE_SIG_KEYS,
     PREFIX_COLOR_RULES,
     USECASE_SHAPE_PREFIX,
@@ -242,6 +243,14 @@ def validate(target_path: Path, template_path: Path, *, strict: bool = False):
         label_html = node.get("label_html", "")
         label_text = node.get("label", "")
         if label_text:
+            # Check for NaN font sizes first
+            if FONT_SIZE_NAN_RE.search(label_html):
+                violations.append(Violation(
+                    ERROR, "font-size-nan", label_text, node_id,
+                    expected="valid font size",
+                    actual="NaNpx",
+                    fix_hint="Change NaN to 15px",
+                ))
             sizes_found = FONT_SIZE_RE.findall(label_html)
             # Only check explicitly set font sizes; missing = default (OK)
             for size in sizes_found:
@@ -378,7 +387,7 @@ def validate(target_path: Path, template_path: Path, *, strict: bool = False):
 
 # ===== Auto-fix =============================================================
 
-FIXABLE_KINDS = {"node-size", "font-size", "page-settings"}
+FIXABLE_KINDS = {"node-size", "font-size", "font-size-nan", "page-settings"}
 
 
 def apply_fixes(target_path: Path, template_path: Path, violations: list[Violation]) -> tuple[list[str], list[Violation]]:
@@ -433,8 +442,30 @@ def apply_fixes(target_path: Path, template_path: Path, violations: list[Violati
                     fixed.append(f"[{v.kind}] {v.node_id} ({v.label}): {old_w}x{old_h} -> {target_size[0]}x{target_size[1]}")
                     continue
 
+        elif v.kind == "font-size-nan" and v.node_id in cell_by_id:
+            elem_type, elem, cell = cell_by_id[v.node_id]
+            if elem_type == "UserObject":
+                old_html = elem.attrib.get("label", "")
+                new_html = old_html.replace("font-size:NaNpx", "font-size:15px")
+                if new_html != old_html:
+                    elem.attrib["label"] = new_html
+                    fixed.append(f"[{v.kind}] {v.node_id} ({v.label}): NaNpx -> 15px")
+                    continue
+            else:
+                old_html = cell.attrib.get("value", "")
+                new_html = old_html.replace("font-size:NaNpx", "font-size:15px")
+                if new_html != old_html:
+                    cell.attrib["value"] = new_html
+                    fixed.append(f"[{v.kind}] {v.node_id} ({v.label}): NaNpx -> 15px")
+                    continue
+
         elif v.kind == "font-size" and v.node_id in cell_by_id:
             elem_type, elem, cell = cell_by_id[v.node_id]
+            # Skip font-size fix for Actor nodes — they use 12px inline labels
+            raw_style = cell.attrib.get("style", "")
+            if ACTOR_SHAPE_PREFIX in raw_style:
+                remaining.append(v)
+                continue
             # Fix inline font-size in label HTML
             old_size = v.actual.replace("px", "")
             closest = _find_closest_font_size(old_size, baseline["font_sizes"])
@@ -591,9 +622,22 @@ def main() -> int:
 
     violations = validate(args.file, args.template, strict=args.strict)
 
+    # Detect Visio-imported file
+    try:
+        _raw = args.file.read_text(encoding="utf-8", errors="ignore")
+        if "vsdxID" in _raw:
+            print("NOTE: This file was imported from Visio (.vsdx). "
+                  "Semantic colors and direct-line edges are preserved as-is.")
+    except Exception:
+        pass
+
     if args.fix:
-        # Backup first
+        # Backup: use .bak.orig for first-ever backup, never overwrite it
+        orig_backup = args.file.with_suffix(args.file.suffix + ".bak.orig")
         backup_path = args.file.with_suffix(args.file.suffix + ".bak")
+        if not orig_backup.exists():
+            shutil.copy2(args.file, orig_backup)
+            print(f"Original backup saved to {orig_backup}")
         shutil.copy2(args.file, backup_path)
         print(f"Backup saved to {backup_path}")
 
