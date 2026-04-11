@@ -19,20 +19,40 @@ description: 用于 draw.io/diagrams.net 用例图的标准化、解析与校验
 - 连线可使用正交折线或直连线（两种均合法），设置 entry/exit，并分车道避免重叠。
 - 第三方平台/外部系统统一使用 `MJ_EX_` 前缀与浅灰分区底色。
 
-### 2) 分析/校验已有用例图（含 Visio 导入后处理）
-- 运行脚本生成清单：
-  - `python3 scripts/extract_drawio_inventory.py <file.drawio.xml> --output <report.md>`
-- 运行强制校验（不通过即返工）：
-  - `python3 scripts/validate_drawio_standard.py <file.drawio.xml>`
-  - 加 `--strict`：将 WARNING 也视为失败，并启用命名规范检查
-  - 加 `--fix`：自动修复可修复的违规（node-size, font-size, font-size-nan, page-settings）
-- 检测交叉线并添加 Line Jumps：
-  - `python3 scripts/auto_line_jumps.py <file.drawio.xml>`
-- 对照标准：
-  - `references/usecase-drawio-standard.md`（含 §6.2 Visio 导入处理规范）
-  - `references/usecase-style-strings.md`
-- 对照模板基线：
-  - `references/usecase-drawio-inventory.md`
+### 2) 修正/校验已有用例图（核心流程）
+
+当用户说"帮我修正/校验这个 drawio 文件"时，严格按以下顺序执行：
+
+**Step 1：诊断（只看不动）**
+```bash
+python3 scripts/extract_drawio_inventory.py <file> --output <report.md>
+python3 scripts/validate_drawio_standard.py <file>
+```
+分析校验报告，把问题分成两类：
+- **A类 — 图的问题**（font-size、node-size、NaN、page-settings）→ 用 `--fix` 自动修
+- **B类 — 模板的问题**（node-style、edge-style 大面积违规）→ 说明模板白名单可能需要扩展
+
+**Step 2：判断是改图还是改模板**
+- 如果 node-style/edge-style 违规超过 20 个，大概率是模板白名单太窄，不是图画错了
+- 此时应该分析图中使用的样式是否有合理的语义（如颜色区分版本、连线区分路径类型）
+- 如果样式合理 → 扩展模板白名单（往 `assets/usecase-template.drawio.xml` 加样式变体）
+- 如果样式确实不规范 → 才考虑修正图
+
+**Step 3：安全修复**
+```bash
+python3 scripts/validate_drawio_standard.py <file> --fix
+```
+只用内置的 `--fix`。禁止自己写脚本批量改 fillColor、edgeStyle、strokeColor 或布局坐标。
+
+**Step 4：检测交叉线**
+```bash
+python3 scripts/auto_line_jumps.py <file>
+```
+
+**Step 5：输出报告**
+告诉用户：修了什么、还剩什么、哪些需要作者在 draw.io 里手动补。
+
+> **绝对禁止**：写自定义脚本批量替换节点颜色、连线样式或布局。这会破坏图的语义信息和视觉布局。所有自动修复必须通过内置的 `--fix` 进行。
 
 ### 3) 更新标准（迭代）
 - 若模板调整，先更新 `assets/usecase-template.drawio.xml`。
