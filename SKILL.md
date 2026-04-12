@@ -1,6 +1,6 @@
 ---
 name: drawio-skill
-description: 用于 draw.io/diagrams.net 用例图的标准化、解析与校验。适用于：分析 drawio XML、提取节点/连线/样式细节、制定或执行用例图规范、基于模板生成新用例图、检查样式一致性、自动修复常见违规、检测交叉线并添加 Line Jumps。也适用于处理从 Visio (.vsdx) 导入的 drawio 文件 — 自动检测 Visio 来源并安全修复 NaN 字号等导入问题，同时保留语义颜色和连线布局不变。
+description: 当用户要对 .drawio 文件做任何检查、修复、校验，或涉及用例图样式标准时，必须调用此技能获取内置脚本。覆盖：drawio 文件问题排查与自动修复；用例图样式合规检查（字号、颜色、节点尺寸、连线、Actor 尺寸）；Visio 导入 drawio 产生的 NaN 字号修复；drawio 交叉线自动加 line jumps；基于模板新建标准用例图。不覆盖：PNG 导出、格式转换、流程图、非 drawio 文件。
 ---
 
 # draw.io 用例图标准化 Skill
